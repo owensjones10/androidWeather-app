@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/currentWeatherFragment">
+
+    <fragment
+        android:id="@+id/currentWeatherFragment"
+        android:name="com.example.weatherapp.ui.CurrentWeatherFragment"
+        android:label="Current Weather">
+        <action
+            android:id="@+id/action_current_to_daily"
+            app:destination="@id/dailyForecastFragment" />
+        <action
+            android:id="@+id/action_current_to_settings"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dailyForecastFragment"
+        android:name="com.example.weatherapp.ui.DailyForecastFragment"
+        android:label="7-Day Forecast">
+        <action
+            android:id="@+id/action_daily_to_current"
+            app:destination="@id/currentWeatherFragment" />
+        <action
+            android:id="@+id/action_daily_to_settings"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.weatherapp.ui.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>

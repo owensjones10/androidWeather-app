@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="weather_icon">Weather icon</string>
+    <string name="use_device_location">Use device location</string>
+    <string name="enter_zip">Enter ZIP code</string>
+    <string name="units_label">Units</string>
+    <string name="celsius">Celsius</string>
+    <string name="fahrenheit">Fahrenheit</string>
+    <string name="enable_notifications">Enable notifications</string>
+    <string name="save">Save</string>
+</resources>
